@@ -1,0 +1,186 @@
+{
+  "version": "1.0",
+  "tabs": [
+    {
+      "name": "Driver Dashboard",
+      "grid_layout": {
+        "columns": 3,
+        "rows": 3
+      },
+      "widgets": [
+        {
+          "title": "Camera Feed",
+          "type": "Camera Stream",
+          "position": {
+            "col": 0,
+            "row": 0,
+            "width": 2,
+            "height": 2
+          },
+          "properties": {
+            "Camera Choice": "Driver Camera"
+          }
+        },
+        {
+          "title": "Robot State",
+          "type": "Text View",
+          "position": {
+            "col": 2,
+            "row": 0,
+            "width": 1,
+            "height": 1
+          },
+          "properties": {
+            "Topic": "/SmartDashboard/RobotState"
+          }
+        },
+        {
+          "title": "Match Time",
+          "type": "Match Time",
+          "position": {
+            "col": 2,
+            "row": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "title": "Drive Speed",
+          "type": "Number Bar",
+          "position": {
+            "col": 0,
+            "row": 2,
+            "width": 1,
+            "height": 1
+          },
+          "properties": {
+            "Topic": "/SmartDashboard/DriveSpeed",
+            "Min": -1.0,
+            "Max": 1.0,
+            "Center": 0.0,
+            "Orientation": "HORIZONTAL",
+            "Number of tick marks": 5
+          }
+        },
+        {
+          "title": "Turn Rate",
+          "type": "Number Bar",
+          "position": {
+            "col": 1,
+            "row": 2,
+            "width": 1,
+            "height": 1
+          },
+          "properties": {
+            "Topic": "/SmartDashboard/TurnRate",
+            "Min": -1.0,
+            "Max": 1.0,
+            "Center": 0.0,
+            "Orientation": "HORIZONTAL",
+            "Number of tick marks": 5
+          }
+        },
+        {
+          "title": "Battery Voltage",
+          "type": "Voltage View",
+          "position": {
+            "col": 2,
+            "row": 2,
+            "width": 1,
+            "height": 1
+          },
+          "properties": {
+            "Topic": "/SmartDashboard/BatteryVoltage",
+            "Min": 0.0,
+            "Max": 13.0,
+            "Center": 6.5,
+            "Orientation": "HORIZONTAL",
+            "Number of tick marks": 5
+          }
+        }
+      ]
+    },
+    {
+      "name": "Diagnostics",
+      "grid_layout": {
+        "columns": 2,
+        "rows": 3
+      },
+      "widgets": [
+        {
+          "title": "Left Motor Output",
+          "type": "Graph",
+          "position": {
+            "col": 0,
+            "row": 0,
+            "width": 1,
+            "height": 1
+          },
+          "properties": {
+            "Topic": "/SmartDashboard/LeftMotorOutput",
+            "Visible time": 10.0
+          }
+        },
+        {
+          "title": "Right Motor Output",
+          "type": "Graph",
+          "position": {
+            "col": 1,
+            "row": 0,
+            "width": 1,
+            "height": 1
+          },
+          "properties": {
+            "Topic": "/SmartDashboard/RightMotorOutput",
+            "Visible time": 10.0
+          }
+        },
+        {
+          "title": "Left Joystick Y",
+          "type": "Number Slider",
+          "position": {
+            "col": 0,
+            "row": 1,
+            "width": 1,
+            "height": 1
+          },
+          "properties": {
+            "Topic": "/SmartDashboard/LeftJoystickY",
+            "Min": -1.0,
+            "Max": 1.0
+          }
+        },
+        {
+          "title": "Right Joystick Y",
+          "type": "Number Slider",
+          "position": {
+            "col": 1,
+            "row": 1,
+            "width": 1,
+            "height": 1
+          },
+          "properties": {
+            "Topic": "/SmartDashboard/RightJoystickY",
+            "Min": -1.0,
+            "Max": 1.0
+          }
+        },
+        {
+          "title": "System Status",
+          "type": "Boolean Box",
+          "position": {
+            "col": 0,
+            "row": 2,
+            "width": 2,
+            "height": 1
+          },
+          "properties": {
+            "Topic": "/SmartDashboard/SystemHealthy",
+            "True color": "#00FF00",
+            "False color": "#FF0000"
+          }
+        }
+      ]
+    }
+  ]
+}
